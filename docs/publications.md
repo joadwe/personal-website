@@ -23,7 +23,7 @@
       <button class="jw-chart-mode-btn" type="button" data-jw-chart-mode="citations" aria-pressed="false" disabled>Citations/year</button>
     </div>
   </div>
-  <canvas id="jw-pub-chart" data-jw-chart='{"labels": ["2014", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "values": [1, 2, 9, 9, 32, 6, 6, 8, 8, 5, 5]}'></canvas>
+  <canvas id="jw-pub-chart" data-jw-chart='{"labels": ["2014", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "values": [1, 2, 9, 9, 32, 6, 6, 8, 8, 5, 8]}'></canvas>
 </div>
 
 !!! info "Publications, Chapters, Patents and Datasets"
@@ -49,6 +49,18 @@
 
 <div class="jw-pub-item" data-jw-type="publication" data-jw-year="2026" markdown>
 1. Pantham P, Aleksejeva-Zagura E, Barreiro K, Burger D, Burnett LA, Fisher MC, Leivo J, Martens E, Ng MSY, Nolan JP, Svenningsen P, Varik I, Velthut-Meikas A, Welsh J, Erdbrügger U, Puhka M (2026), **Sex Differences in Urinary Extracellular Vesicles Originating from the Genitourinary System in Health and Disease**, Am J Physiol Renal Physiol, doi: 10.1152/ajprenal.00402.2025, [[website](https://doi.org/10.1152/ajprenal.00402.2025){:target="_blank"}]
+</div>
+
+<div class="jw-pub-item" data-jw-type="patent" data-jw-year="2026" markdown>
+1. Mage PL, Bai W, Welsh JA, **Gain-independent flow cytometry data**, [[website](https://patents.google.com/patent/US20260219159A1/en){:target="_blank"}]
+</div>
+
+<div class="jw-pub-item" data-jw-type="patent" data-jw-year="2026" markdown>
+1. Wu A, Zou J, Simon JS, Welsh JA, **Light detection systems for small particle detection and methods of use thereof**, [[website](https://patents.google.com/patent/US20260298795A1/en){:target="_blank"}]
+</div>
+
+<div class="jw-pub-item" data-jw-type="patent" data-jw-year="2026" markdown>
+1. Welsh J, Mage PL, **Methods for calibrating spectral data signals in flow cytometry data and systems for same**, [[website](https://patents.google.com/patent/US20260227322A1/en){:target="_blank"}]
 </div>
 
 ## 2025

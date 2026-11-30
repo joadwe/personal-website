@@ -2,6 +2,7 @@
 # Install a per-user hourly launchd job for publishing Docker Scholar exports.
 set -euo pipefail
 
+export PATH="/opt/homebrew/bin:$HOME/.local/bin:/usr/local/bin:$PATH"
 repo_root="$(cd "$(dirname "$0")/.." && pwd)"
 label="co.uk.joshuawelsh.personal-website-scholar"
 agent_path="$HOME/Library/LaunchAgents/$label.plist"
@@ -13,7 +14,7 @@ if [[ ! -d "$mirror_repo/.git" ]]; then
   mkdir -p "$(dirname "$mirror_repo")"
   git clone --branch main --single-branch "$(git -C "$repo_root" remote get-url origin)" "$mirror_repo"
 fi
-"$HOME/.local/bin/uv" --directory "$mirror_repo" sync --locked
+uv --directory "$mirror_repo" sync --locked
 
 python3 - "$mirror_repo" "$agent_path" "$log_path" "$label" <<'PY'
 import plistlib
