@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-07T02:35:29.396446+00:00",
+  "generated_at": "2026-11-30T03:38:01.281034+00:00",
   "profile": {
     "id": 1,
     "scholar_id": "DzpMNxoAAAAJ",
@@ -8,15 +8,15 @@
     "affiliation": "Senior Staff Scientist, Waters",
     "interests": "Flow Cytometry",
     "h_index": 29,
-    "i10_index": 43,
-    "total_citations": 24439,
+    "i10_index": 42,
+    "total_citations": 25058,
     "thumbnail_url": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=DzpMNxoAAAAJ&citpid=2",
-    "last_synced": "2026-11-07T02:00:00.588391+00:00"
+    "last_synced": "2026-11-30T03:37:13.910107+00:00"
   },
   "citation_history": [
     {
       "year": 2018,
-      "citations": 52
+      "citations": 51
     },
     {
       "year": 2019,
@@ -24,31 +24,31 @@
     },
     {
       "year": 2020,
-      "citations": 1718
+      "citations": 1717
     },
     {
       "year": 2021,
-      "citations": 2432
+      "citations": 2435
     },
     {
       "year": 2022,
-      "citations": 2633
+      "citations": 2635
     },
     {
       "year": 2023,
-      "citations": 2820
+      "citations": 2822
     },
     {
       "year": 2024,
-      "citations": 3518
+      "citations": 3516
     },
     {
       "year": 2025,
-      "citations": 4595
+      "citations": 4564
     },
     {
       "year": 2026,
-      "citations": 5801
+      "citations": 6417
     }
   ],
   "publication_counts": {
@@ -63,24 +63,24 @@
       "2023": 12,
       "2024": 10,
       "2025": 7,
-      "2026": 8
+      "2026": 9
     },
     "by_type": {
-      "patent": 8,
+      "patent": 11,
       "preprint": 3,
       "protocol": 23,
-      "publication": 80
+      "publication": 78
     },
-    "total": 114
+    "total": 115
   },
   "publications": [
     {
-      "id": 13593,
+      "id": 167,
       "title": "Minimal information for studies of extracellular vesicles 2018 (MISEV2018): a position statement of the International Society for Extracellular Vesicles and update of the …",
       "authors": "Clotilde Théry and Kenneth Whitaker Witwer and Elena Aïkawa and María José Alcaraz and Johnathon David Anderson and Ramaroson Andriantsitohaina and Anna Antoniou and Tanina Arab and Fabienne Archer and Georgia K. Atkin‐Smith and D. Craig Ayre and Jean‐Marie Bach and Daniel Bachurski and Hossein Baharvand and Leonora Balaj and Shawn Baldacchino and Natalie Norwood Bauer and Amy A. Baxter and Mary Bebawy and Carla J. Beckham and Apolonija Bedina Zavec and Abderrahim Benmoussa and Anna Concetta Berardi and Paolo Bergese and Ewa Bielska and Cherie Blenkiron and Sylwia Bobis‐Wozowicz and Éric Boilard and Wilfrid Boireau and Antonella Bongiovanni and Francesc Enric Borràs and Steffi Bösch and Chantal M. Boulanger and Xandra O. Breakefield and Andrew M. Breglio and Meadhbh Á. Brennan and David R. Brigstock and Alain R. Brisson and Marike L. D. Broekman and Jacqueline Bromberg and Paulina Bryl‐Górecka and Shilpa J. Buch and Amy H. Buck and Dylan E Burger and Sara Busatto and Dominik Buschmann and Benedetta Bussolati and Edit I. Buzás and James Brian Byrd and Giovanni Camussi and David R. F. Carter and Sarah Caruso and Lawrence W. Chamley and Yu‐Ting Chang and Chihchen Chen and Daiwen Chen and Lesley Cheng and Andrew R. Chin and Aled Clayton and Stefano Piatto Clerici and Alex Cocks and Emanuele Cocucci and Robert J. Coffey and Anabela Cordeiro‐da‐Silva and Yvonne Couch and Frank A. W. Coumans and Beth Coyle and Rossella Crescitelli and Miriã Ferreira Criado and Crislyn D’Souza‐Schorey and Saumya Das and Amrita Datta Chaudhuri and Paola de Candia and Eliezer F De Santana and Olivier De Wever and Hernando Antonio Del Portillo and Tanguy Demaret and Sarah Deville and Andrew Devitt and Bert Dhondt and Dolores Di Vizio and Lothar C. Dieterich and Vincenza Dolo and Ana Paula Domínguez Rubio and Massimo Dominici and Maurício Rocha Dourado and Tom A. P. Driedonks and Filipe V. Duarte and Heather M. Duncan and Ramon M. Eichenberger and Karin M. Ekström and Samir EL Andaloussi and Céline Élie-Caille and Uta Erdbrügger and Juan Manuel Falcón‐Pérez and Farah Fatima and Jason E. Fish and Miguel Flores‐Bellver and András I. Försönits and Annie Frelet‐Barrand",
       "venue": "",
       "year": 2018,
-      "total_citations": 13070,
+      "total_citations": 13238,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -137,13 +137,13 @@
       "id": 2,
       "title": "Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches",
       "authors": "Joshua A Welsh and Deborah C. I. Goberdhan and Lorraine O’Driscoll and Edit I. Buzás and Cherie Blenkiron and Benedetta Bussolati and Houjian Cai and Dolores Di Vizio and Tom A. P. Driedonks and Uta Erdbrügger and Juan Manuel Falcón‐Pérez and Qing‐Ling Fu and Andrew Francis Hill and Metka Lenassi and Sai Kiang Lim and My G Mahoney and Sujata Mohanty and Andreas Möller and Rienk Nieuwland and Takahiro Ochiya and Susmita Sahoo and Ana Cláudia Torrecilhas and Lei Zheng and Andries Zijlstra and Sarah Abuelreich and Reem Bagabas and Paolo Bergese and Esther Bridges and Marco Brucale and Dylan E Burger and Randy P. Carney and Emanuele Cocucci and Rossella Crescitelli and Edveena Hanser and Adrian Llewellyn Harris and Norman J. Haughey and An Hendrix and Alexander R. Ivanov and Tijana Jovanović‐Talisman and Nicole A. Kruh‐Garcia and Vroniqa Ku'ulei‐Lyn Faustino and Diego Kyburz and Cecilia Lässer and Kathleen M. Lennon and Jan O. Lötvall and Adam L. Maddox and Elena S. Martens‐Uzunova and Rachel R. Mizenko and Lauren A. Newman and Andrea Ridolfi and Eva Rohde and Tatu Rojalin and Andrew Rowland and András Saftics and Ursula S. Sandau and Julie Anne Saugstad and Faezeh Shekari and Simon Swift and Dmitry Ter‐Ovanesyan and Juan Pablo Tosar and Zivile Useckaite and Francesco Valle and Zoltán Varga and Edwin van der Pol and Martijn J. C. van Herwijnen and Marca H. M. Wauben and Ann Marie Wehman and Sarah Williams and Andrea Zendrini and Alan J. Zimmerman and Clotilde Théry and Kenneth Whitaker Witwer",
-      "venue": "",
+      "venue": "Journal of extracellular vesicles",
       "year": 2024,
-      "total_citations": 6025,
-      "pub_url": "",
+      "total_citations": 6477,
+      "pub_url": "https://isevjournals.onlinelibrary.wiley.com/doi/abs/10.1002/jev2.12404",
       "pub_type": "manuscript",
       "website_type": "publication",
-      "doi": null,
+      "doi": "10.1002/jev2.12404",
       "citation_history": [
         {
           "year": 2024,
@@ -165,8 +165,8 @@
       "authors": "Marcel Ivan Ramirez and María Galli de Amorim and Catarina Gadelha and Ivana Milic and Joshua A Welsh and Vanessa M. Freitas and Muhammad Nawaz and Naveed Akbar and Yvonne Couch and Laura Makin and Fiona G. M. Cooke and Andre Luiz Vettore and Patricia X. Batista and Roberta Cordeiro Freezor and Julia Alejandra Pezuk and Lívia Rosa-Fernandes and Ana Cláudia Oliveira Carreira and Andrew Devitt and Laura Jacobs and Israel Tojal da Silva and Gillian Coakley and Diana Noronha Nunes and Dave Carter and Giuseppe Palmisano and Emmanuel Dias‐Neto",
       "venue": "",
       "year": 2018,
-      "total_citations": 656,
-      "pub_url": "",
+      "total_citations": 663,
+      "pub_url": "https://pubs.rsc.org/en/content/articlehtml/2018/nr/c7nr08360b",
       "pub_type": "manuscript",
       "website_type": "publication",
       "doi": null,
@@ -210,12 +210,12 @@
       ]
     },
     {
-      "id": 6234,
+      "id": 171,
       "title": "MIFlowCyt-EV: a framework for standardized reporting of extracellular vesicle flow cytometry experiments",
       "authors": "Joshua A Welsh and Edwin van der Pol and Ger J. A. Arkesteijn and Michel Bremer and Alain R. Brisson and Frank A. W. Coumans and Françoise Dignat‐George and Erika Duggan and Ionita Calin Ghiran and Bernd Giebel and André Görgens and An Hendrix and Romaric Lacroix and Joanne A Lannigan and Sten F.W.M. Libregts and Estefanía Lozano−Andrés and Aizea Morales‐Kastresana and Stéphane Robert and Leonie de Rond and Tobias Tertel and John Tigges and Olivier De Wever and Xiaomei Yan and Rienk Nieuwland and Marca H. M. Wauben and John P. Nolan and Jennifer Clare Jones",
       "venue": "",
       "year": 2020,
-      "total_citations": 611,
+      "total_citations": 623,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -264,6 +264,10 @@
       "doi": "10.1080/20013078.2020.1713526",
       "citation_history": [
         {
+          "year": 2019,
+          "citations": 2
+        },
+        {
           "year": 2020,
           "citations": 31
         },
@@ -299,7 +303,7 @@
       "authors": "André Görgens and Michel Bremer and Rita Ferrer-Tur and Florian Murke and Tobias Tertel and Peter Alexander Horn and Sebastian Thalmann and Joshua A Welsh and Christine Probst and Coralie L. Guérin and Chantal M. Boulanger and Jennifer Clare Jones and Helmut Hanenberg and Uta Erdbrügger and Joanne A Lannigan and Franz Lennard Ricklefs and Samir EL Andaloussi and Bernd Giebel",
       "venue": "",
       "year": 2019,
-      "total_citations": 425,
+      "total_citations": 430,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -340,7 +344,7 @@
       ]
     },
     {
-      "id": 8435,
+      "id": 174,
       "title": "Optimisation of imaging flow cytometry for the analysis of single extracellular vesicles by using fluorescence‐tagged vesicles as biological reference material",
       "authors": "André Görgens and Michel Bremer and Rita Ferrer‐Tur and Florian Murke and Tobias Tertel and Peter A Horn and Sebastian Thalmann and Joshua A Welsh and Christine Probst and Coralié Guerin and Chantal M Boulanger and Jennifer C Jones and Helmut Hanenberg and Uta Erdbrügger and Joanne Lannigan and Franz L Ricklefs and Samir El‐Andaloussi and Bernd Giebel",
       "venue": "Journal of extracellular vesicles",
@@ -391,7 +395,7 @@
       "authors": "Kenneth Whitaker Witwer and Deborah C. I. Goberdhan and Lorraine O’Driscoll and Clotilde Théry and Joshua A Welsh and Cherie Blenkiron and Edit I. Buzás and Dolores Di Vizio and Uta Erdbrügger and Juan Manuel Falcón‐Pérez and Qing‐Ling Fu and Andrew Francis Hill and Metka Lenassi and Jan O. Lötvall and Rienk Nieuwland and Takahiro Ochiya and Sophie Rome and Susmita Sahoo and Lei Zheng",
       "venue": "",
       "year": 2021,
-      "total_citations": 403,
+      "total_citations": 404,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -425,7 +429,7 @@
       "authors": "Oscar D. Murillo and William Thistlethwaite and Joel S. Rozowsky and Sai Lakshmi Subramanian and Rocco Lucero and Neethu Shah and Andrew R. Jackson and Srimeenakshi Srinivasan and Allen Y. Chung and Clara D. Laurent and Robert R. Kitchen and Timur R. Galeev and Jonathan Warrell and James A. Diao and Joshua A Welsh and Kristina Hanspers and Anders Riutta and Sebastian Burgstaller-Muehlbacher and Ravi V. Shah and Ashish Yeri and Lisa M. Miller Jenkins and Mehmet Eren Ahsen and Carlos Cordon‐Cardo and Navneet Dogra and Stacey M. Gifford and Joshua T. Smith and Gustavo A. Stolovitzky and Ashutosh Kumar Tewari and Benjamin H. Wunsch and Kamlesh Kumar Yadav and Kirsty Danielson and Justyna Filant and Courtney Moeller and Parham Nejad and Anu Paul and Bridget Simonson and David Wong and Xuan Zhang and Leonora Balaj and Roopali Gandhi and Anil K. Sood and Roger P. Alexander and Liang Wang and Chunlei Wu and David T. Wong and David J. Galas and Kendall R. Van Keuren‐Jensen and Tushar C. Patel and Jennifer Clare Jones and Saumya Das and Kei-Hoi Cheung and Alexander R. Pico and Andrew I. Su and Robert L. Raffaı̈ and Louise Chang Laurent and Matthew E. Roth and Mark Gerstein and Aleksandar Milosavljevic",
       "venue": "",
       "year": 2019,
-      "total_citations": 375,
+      "total_citations": 380,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -471,7 +475,7 @@
       "authors": "Joshua A Welsh and Ger J. A. Arkesteijn and Michel Bremer and Michael Cimorelli and Françoise Dignat‐George and Bernd Giebel and André Görgens and An Hendrix and Martine Kuiper and Romaric Lacroix and Joanne A Lannigan and Ton G. J. M. van Leeuwen and Estefanía Lozano−Andrés and Shoaib Rao and Stéphane Robert and Leonie de Rond and Vera A. Tang and Tobias Tertel and Xiaomei Yan and Marca H. M. Wauben and John P. Nolan and Jennifer Clare Jones and Rienk Nieuwland and Edwin van der Pol",
       "venue": "",
       "year": 2023,
-      "total_citations": 306,
+      "total_citations": 310,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -501,7 +505,7 @@
       "authors": "Oscar P. B. Wiklander and Rakibe Beklem Bostancıoğlu and Joshua A Welsh and Antje Maria Zickler and Florian Murke and Giulia Corso and Ulrika Felldin and Daniel W. Hagey and Björn Evertsson and Xiuming Liang and Manuela O. Gustafsson and Dara K. Mohammad and Constanze Wiek and Helmut Hanenberg and Michel Bremer and Dhanu Gupta and Mikael Björnstedt and Bernd Giebel and Joel Z. Nordin and Jennifer Clare Jones and Samir EL Andaloussi and André Görgens",
       "venue": "",
       "year": 2018,
-      "total_citations": 304,
+      "total_citations": 308,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -551,7 +555,7 @@
       "authors": "Fabrice Lucien and Dakota Gustafson and Metka Lenassi and Bo Li and Jacob J. Teske and Éric Boilard and Katharina Clemm von Hohenberg and Juan Manuel Falcón‐Pérez and Alice Gualerzi and Antonia Reale and Jennifer Clare Jones and Cecilia Lässer and Charlotte Lawson and Irina A. Nazarenko and Lorraine O’Driscoll and Ryan Charles Pink and Pia R. M. Siljander and Carolina Soekmadji and An Hendrix and Joshua A Welsh and Kenneth Whitaker Witwer and Rienk Nieuwland",
       "venue": "",
       "year": 2023,
-      "total_citations": 203,
+      "total_citations": 217,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -585,7 +589,7 @@
       "authors": "Joshua A Welsh and Judith A. Holloway and James S. Wilkinson and Nicola A. Englyst",
       "venue": "",
       "year": 2017,
-      "total_citations": 187,
+      "total_citations": 188,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -639,7 +643,7 @@
       "authors": "Joshua A. Welsh and Edwin van der Pol and Britta A. Bettin and David R. F. Carter and An Hendrix and Metka Lenassi and Marc‐André Langlois and Alicia Llorente and Arthur S. van de Nes and Rienk Nieuwland and Vera Tang and Lili Wang and Kenneth W. Witwer and Jennifer Clare Jones",
       "venue": "",
       "year": 2020,
-      "total_citations": 181,
+      "total_citations": 185,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -681,7 +685,7 @@
       "authors": "Aled Clayton and Éric Boilard and Edit I. Buzás and Lesley Cheng and Juan Manuel Falcón‐Pérez and Chris Gardiner and Dakota Gustafson and Alice Gualerzi and An Hendrix and Andrew M. Hoffman and Jennifer Clare Jones and Cecilia Lässer and Charlotte Lawson and Metka Lenassi and Irina A. Nazarenko and Lorraine O’Driscoll and Ryan Charles Pink and Pia R. M. Siljander and Carolina Soekmadji and Marca H. M. Wauben and Joshua A Welsh and Kenneth Whitaker Witwer and Lei Zheng and Rienk Nieuwland",
       "venue": "",
       "year": 2019,
-      "total_citations": 177,
+      "total_citations": 179,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -722,7 +726,7 @@
       ]
     },
     {
-      "id": 8442,
+      "id": 183,
       "title": "MIBlood-EV: Minimal information to enhance the quality and reproducibility of blood extracellular vesicle research",
       "authors": "Fabrice Lucien and Dakota Gustafson and Metka Lenassi and Bo Li and Jacob J Teske and Eric Boilard and Katharina Clemm von Hohenberg and Juan Manual Falcón-Perez and Alice Gualerzi and Antonia Reale and Jennifer C Jones and Cecilia Lässer and Charlotte Lawson and Irina Nazarenko and Lorraine O'Driscoll and Ryan Pink and Pia RM Siljander and Carolina Soekmadji and An Hendrix and Joshua A Welsh and Kenneth W Witwer and Rienk Nieuwland",
       "venue": "Journal of extracellular vesicles",
@@ -761,12 +765,16 @@
       "authors": "Aizea Morales‐Kastresana and Thomas Musich and Joshua A Welsh and William G. Telford and Thorsten Demberg and James C. S. Wood and Marty Bigos and Carley D. Ross and Aliaksander Kachynski and Alan Dean and Edward J. Felton and Jonathan Van Dyke and John Tigges and Vasilis Toxavidis and David R. Parks and W. Roy Overton and Aparna Hemant Kesarwala and Gordon James Freeman and Ariel Rosner and Stephen P. Perfetto and Lise Pasquet and Masaki Terabe and Katherine M. McKinnon and Veena Kapoor and Jane B. Trepel and Anu Puri and Hisataka Kobayashi and Bryant C. Yung and Xiaoyuan Shawn Chen and Peter Guion and Peter L. Choyke and Susan Jane Knox and Ionita Calin Ghiran and Marjorie Robert-Guroff and Jay A. Berzofsky and Jennifer Clare Jones",
       "venue": "",
       "year": 2019,
-      "total_citations": 156,
+      "total_citations": 157,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
       "doi": null,
       "citation_history": [
+        {
+          "year": 2019,
+          "citations": 6
+        },
         {
           "year": 2020,
           "citations": 31
@@ -803,7 +811,7 @@
       "authors": "Cécile L. Maire and Marceline Manka Fuh and Kerstin Kaulich and Krystian D. Fita and Ines Stevic and Dieter Henrik Heiland and Joshua A Welsh and Jennifer Clare Jones and André Görgens and Tammo Ricklefs and Lasse Dührsen and Thomas Sauvigny and Simon Andreas Joosse and Guido Reifenberger and Klaus Pantel and Markus Glatzel and Andras G Miklosi and James H. Felce and Marco Caselli and Valerio Pereno and Rudolph Reimer and Hartmut Schlüter and Manfred Westphal and Ulrich Schüller and Katrin Lamszus and Franz Lennard Ricklefs",
       "venue": "",
       "year": 2021,
-      "total_citations": 146,
+      "total_citations": 148,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -841,7 +849,7 @@
       "authors": "Joshua A Welsh and Deborah C. I. Goberdhan and Lorraine O’Driscoll and Clotilde Théry and Kenneth Whitaker Witwer",
       "venue": "",
       "year": 2024,
-      "total_citations": 125,
+      "total_citations": 136,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -864,7 +872,7 @@
     {
       "id": 16,
       "title": "FCMPASS Software Aids Extracellular Vesicle Light Scatter Standardization",
-      "authors": "",
+      "authors": "J. Welsh and P. Horák and J. Wilkinson and V. Ford and Jennifer C. Jones and David C. Smith and J. Holloway and N. Englyst",
       "venue": "",
       "year": 2020,
       "total_citations": 115,
@@ -908,7 +916,7 @@
       ]
     },
     {
-      "id": 8447,
+      "id": 188,
       "title": "MISEV2023: An updated guide to EV research and applications.",
       "authors": "Joshua A Welsh and Deborah C Goberdhan and Lorraine O'Driscoll and Clotilde Thery and Kenneth W Witwer",
       "venue": "",
@@ -934,7 +942,7 @@
       ]
     },
     {
-      "id": 4811,
+      "id": 189,
       "title": "Minimal information for studies of extracellular vesicles 2018 (MISEV2018): A position statement of the International Society for Extracellular Vesicles and update of the MISEV2014 guidelines",
       "authors": "Clotilde Théry and Kenneth Witwer and Elena Aikawa and Maria Jose Alcaraz and Johnathon Anderson and Ramaroson Andriantsitohaina and Anna Antoniou and Tanina Arab and Fabienne Archer and Georgia Atkin-Smith and D Craig Ayre and Jean-Marie Bach and Daniel Bachurski and Hossein Baharvand and Leonora Balaj and Shawn Baldacchino and Natalie Bauer and Amy Baxter and Mary Bebawy and Carla Beckham and Apolonija Bedina Zavec and Abderrahim Benmoussa and Anna Maria Berardi and Paolo Bergese and Ewa Bielska and Cherie Blenkiron and Sylwia Bobis-Wozowicz and Eric Boilard and Wilfrid Boireau and Antonella Bongiovanni and Francesc Borràs and Steffi Bosch and Chantal M Boulanger and Xandra Breakefield and Andrew Breglio and Meadhbh A Brennan and David Brigstock and Alain Brisson and Marike LD Broekman and Jacqueline Bromberg and Paulina Bryl-Gorecka and Shilpa Buch and Amy Buck and Dylan Burger and Sara Busatto and Dominik Buschmann and Benedetta Bussolati and Edit Buzas and James Bryan Byrd and Giovanni Camussi and David RF Carter and Sarah Caruso and Lawrence Chamley and Yu-Ting Chang and Chihchen Chen and Shuai Chen and Lesley Cheng and Andrew Chin and Aled Clayton and Stefano Clerici and Alex Cocks and Emanuele Cocucci and Robert Coffey and Anabela Cordeiro-da-Silva and Yvonne Couch and Frank AW Coumans and Beth Coyle and Rossella Crescitelli and Miria Ferreira Criado and Crislyn D’Souza-Schorey and Saumya Das and Amrita Datta Chaudhuri and Paola de Candia and Eliezer de Santana and Olivier De Wever and Hernando del Portillo and Tanguy Demaret and Sarah Deville and Andrew Devitt and Bert Dhondt and Dolores Di Vizio and Lothar Dieterich and Vincenza Dolo and Ana Paula Dominguez Rubio and Massimo Dominici and Mauricio Dourado and Tom Ap Driedonks and Filipe Duarte and Heather Duncan and Ramon Eichenberger and Karin Ekström and Samir El Andaloussi and Celine Elie-Caille and Uta Erdbrügger and Juan Falcón-Pérez and Farah Fatima and Jason Fish and Miguel Flores-Bellver and András Försönits and Annie Frelet-Barrand and Fabia Fricke and Gregor Fuhrmann and Susanne Gabrielsson and Ana Gamez-Valero and Chris Gardiner and Kathrin Gartner and Raphael Gaudin and Yong Song Gho and Bernd Giebel and Caroline Gilbert and Mario Gimona and Ilaria Giusti and Deborah CI Goberdhan and Andre Goergens and Sharon Gorski and David Greening and Julia Christina Gross and Alice Gualerzi and Gopal Gupta and Dakota Gustafson and Aase Handberg and Reka Haraszti and Paul Harrison and Hargita Hegyesi and An Hendrix and Andrew Hill and Fred Hochberg and Karl F Hoffmann and Beth Holder and Harry Holthöfer and Baharak Hosseinkhani and Guoku Hu and Yiyao Huang and Veronica Huber and Stuart Hunt and Ahmed Gamal-Eldin Ibrahim and Tsuneya Ikezu and Jameel Inal and Mustafa Isin and Alena Ivanova and Hannah Jackson and Soren Jacobsen and Steven Jay and Muthuvel Jayachandran and Guido Jenster and Lanzhou Jiang and Suzanne Johnson and Jennifer Jones and Ambrose Jong and Tijana Jovanovic-Talisman",
       "venue": "Journal of extracellular vesicles",
@@ -1022,7 +1030,7 @@
       ]
     },
     {
-      "id": 8790,
+      "id": 191,
       "title": "Consortium, M.; Théry, C.; Witwer, KW, Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches",
       "authors": "",
       "venue": "",
@@ -1053,7 +1061,7 @@
       "authors": "Aled Clayton and Dominik Buschmann and James Brian Byrd and David R. F. Carter and Lesley Cheng and Carolyn C. Compton and George Gaby Daaboul and Andrew Devitt and Juan Manuel Falcón‐Pérez and Chris Gardiner and Dakota Gustafson and Paul Harrison and Clemens Helmbrecht and An Hendrix and Andrew Francis Hill and Andrew M. Hoffman and Jennifer Clare Jones and Raghu Kalluri and Ji Yoon Kang and Benedikt Kirchner and Cecilia Lässer and Charlotte Lawson and Metka Lenassi and Carina Levin and Alicia Llorente and Elena S. Martens‐Uzunova and Andreas Möller and Luca Musante and Takahiro Ochiya and Ryan Charles Pink and Hidetoshi Tahara and Marca H. M. Wauben and Jason Paul Webber and Joshua A Welsh and Kenneth Whitaker Witwer and Hang Hubert Yin and Rienk Nieuwland",
       "venue": "",
       "year": 2018,
-      "total_citations": 76,
+      "total_citations": 75,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -1166,17 +1174,21 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "title": "Inter‐laboratory multiplex bead‐based surface protein profiling of MSC‐derived EV preparations identifies MSC‐EV surface marker signatures",
       "authors": "Vivian V. T. Nguyen and Joshua A Welsh and Tobias Tertel and Andre B.H. Choo and Simonides Immanuel van de Wakker and Kyra A. Y. Defourny and Bernd Giebel and Pieter Vader and Jayanthi Padmanabhan and Sai Kiang Lim and Esther N. M. Nolte‐‘t Hoen and Marianne Christina Verhaar and Rakibe Beklem Bostancıoğlu and Antje Maria Zickler and Jiǎ Hóng and Jennifer Clare Jones and Samir EL Andaloussi and Bas W. M. van Balkom and André Görgens",
       "venue": "",
       "year": 2024,
-      "total_citations": 56,
+      "total_citations": 57,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
       "doi": null,
       "citation_history": [
+        {
+          "year": 2024,
+          "citations": 2
+        },
         {
           "year": 2025,
           "citations": 30
@@ -1188,7 +1200,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "Comparison of EV characterization by commercial high‐sensitivity flow cytometers and a custom single‐molecule flow cytometer",
       "authors": "James Kim and Shihan Xu and Seung‐Ryoung Jung and Alya Nguyen and Yuanhua Cheng and Mengxia Zhao and Bryant S. Fujimoto and Wyatt C. Nelson and Perry G. Schiro and Jeffrey L. Franklin and James N. Higginbotham and Robert J. Coffey and Min Yan Shi and Lucia N. Vojtech and Florian Hladik and Muneesh Tewari and John Tigges and Ionita Calin Ghiran and Tijana Jovanović‐Talisman and Louise Chang Laurent and Saumya Das and Olesia A. Gololobova and Kenneth Whitaker Witwer and Tuoye Xu and Alain Charest and Kendall Jensen and Robert L. Raffaı̈ and Jennifer Clare Jones and Joshua A Welsh and John P. Nolan and Daniel T. Chiu",
       "venue": "",
@@ -1214,7 +1226,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "Minimum information to report about a flow cytometry experiment on extracellular vesicles: Communication from the ISTH SSC subcommittee on vascular biology",
       "authors": "Edwin van der Pol and Joshua A Welsh and Rienk Nieuwland",
       "venue": "",
@@ -1225,6 +1237,10 @@
       "website_type": "publication",
       "doi": null,
       "citation_history": [
+        {
+          "year": 2021,
+          "citations": 1
+        },
         {
           "year": 2022,
           "citations": 4
@@ -1337,12 +1353,16 @@
       "authors": "Getúlio Pereira de Oliveira and Joshua A Welsh and Brandy Pinckney and Cintia Cristina Palu and Shulin Lu and Alan J. Zimmerman and Raquel Hora Barbosa and Parul Sahu and Maeesha Noshin and Suryaram Gummuluru and John Tigges and Jennifer Clare Jones and Alexander R. Ivanov and Ionita Calin Ghiran",
       "venue": "",
       "year": 2023,
-      "total_citations": 37,
+      "total_citations": 38,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
       "doi": null,
       "citation_history": [
+        {
+          "year": 2023,
+          "citations": 1
+        },
         {
           "year": 2024,
           "citations": 9
@@ -1363,7 +1383,7 @@
       "authors": "Bogdan Mateescu and Jennifer Clare Jones and Roger P. Alexander and Eric B. Alsop and Ji Yeong An and Mohammad H. Asghari and Alex C. Boomgarden and Laura Bouchareychas and Alfonso Cayota and Hsueh‐Chia Chang and Alain Charest and Daniel T. Chiu and Robert J. Coffey and Saumya Das and Peter L De Hoff and Andrew J. deMello and Crislyn D’Souza‐Schorey and David A. Elashoff and Kiarash Rahmani Eliato and Jeffrey L. Franklin and David J. Galas and Mark Gerstein and Ionita Calin Ghiran and David B. Go and Stephen J. Gould and Tristan Grogan and James N. Higginbotham and Florian Hladik and Tony Jun Huang and Xiaoye Huo and Elizabeth D. Hutchins and Dennis K. Jeppesen and Tijana Jovanović‐Talisman and Betty Y.S. Kim and Sung Hoon Kim and Kyoung‐Mee Kim and Yong Deok Kim and Robert R. Kitchen and Vaughan Knouse and Emily L. LaPlante and Carlito B. Lebrilla and L. James Lee and Kathleen M. Lennon and Guoping Li and Feng Li and Tieyi Li and Tao Liu and Zirui Liu and Adam L. Maddox and Kyle P. McCarthy and Bessie Meechoovet and Nalin H. Maniya and Yingchao Meng and Aleksandar Milosavljevic and Byoung-Hoon Min and Amber L. Morey and Martin Ng and John P. Nolan and Getúlio Pereira de Oliveira and Michael E. Paulaitis and Tuan Anh Phu and Robert L. Raffaı̈ and Eduardo Reátegui and Matthew E. Roth and David Aaron Routenberg and Joel S. Rozowsky and Joseph Rufo and Satyajyoti Senapati and Sigal Shachar and Himani Sharma and Anil K. Sood and Stavros Stavrakis and Alessandra Stürchler and Muneesh Tewari and Juan Pablo Tosar and Alexander K. Tucker‐Schwartz and Andrey A. Turchinovich and Nedyalka Valkov and Kendall R. Van Keuren‐Jensen and Kasey C. Vickers and Lucia N. Vojtech and Wyatt N. Vreeland and Ceming Wang and Kai Wang and Zeyu Wang and Joshua A Welsh and Kenneth Whitaker Witwer and David T. Wong and Jianping Xia and Ya‐Hong Xie and Kai‐Chun Yang and Mikołaj Piotr Zaborowski and Chenguang Zhang and Qin Zhang and Angela M. Zivkovic and Louise Chang Laurent",
       "venue": "",
       "year": 2022,
-      "total_citations": 36,
+      "total_citations": 37,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -1396,7 +1416,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "MPAPASS software enables stitched multiplex, multidimensional EV repertoire analysis and a standard framework for reporting bead-based assays",
       "authors": "Joshua A Welsh and Bryce Killingsworth and Julia Kepley and Tim R. Traynor and Sean M Cook and Jason E. Savage and Jenn Marte and Min-Jung Lee and Hoyoung M. Maeng and Michelle L. Pleet and Setty M. Magaña and André Görgens and Cécile L. Maire and Katrin Lamszus and Franz Lennard Ricklefs and Maria J. Merino and William Marston Linehan and Tim F. Greten and Tomer Cooks and Curtis C. Harris and Andrea Borghese Apolo and Asim B. Abdel‐Mageed and Alexander R. Ivanov and Jane B. Trepel and Matthew E. Roth and Mercedes Tkach and Aleksandar Milosavljevic and Clotilde Théry and Amy Kathleen LeBlanc and Jay A. Berzofsky and Eytan Ruppin and Kenneth Aldape and Kevin A. Camphausen and James L. Gulley and Ionita Calin Ghiran and Steve Jacobson and Jennifer Clare Jones",
       "venue": "",
@@ -1426,6 +1446,44 @@
         {
           "year": 2026,
           "citations": 6
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Flow virometry quantification of host proteins on the surface of HIV-1 pseudovirus particles",
+      "authors": "Jonathan Burnie and Vera A. Tang and Joshua A Welsh and Arvin Tejnarine Persaud and Laxshaginee Thaya and Jennifer Clare Jones and Christina Guzzo",
+      "venue": "",
+      "year": 2020,
+      "total_citations": 30,
+      "pub_url": "",
+      "pub_type": "manuscript",
+      "website_type": "publication",
+      "doi": null,
+      "citation_history": [
+        {
+          "year": 2021,
+          "citations": 5
+        },
+        {
+          "year": 2022,
+          "citations": 3
+        },
+        {
+          "year": 2023,
+          "citations": 4
+        },
+        {
+          "year": 2024,
+          "citations": 7
+        },
+        {
+          "year": 2025,
+          "citations": 5
+        },
+        {
+          "year": 2026,
+          "citations": 5
         }
       ]
     },
@@ -1464,45 +1522,37 @@
       ]
     },
     {
-      "id": 30,
-      "title": "Flow virometry quantification of host proteins on the surface of HIV-1 pseudovirus particles",
-      "authors": "Jonathan Burnie and Vera A. Tang and Joshua A Welsh and Arvin Tejnarine Persaud and Laxshaginee Thaya and Jennifer Clare Jones and Christina Guzzo",
+      "id": 34,
+      "title": "Quantitative flow cytometry enables end-to-end optimization of cross-platform extracellular vesicle studies",
+      "authors": "Sean M Cook and Vera A. Tang and Joanne A Lannigan and Jennifer Clare Jones and Joshua A Welsh",
       "venue": "",
-      "year": 2020,
-      "total_citations": 29,
+      "year": 2023,
+      "total_citations": 28,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
       "doi": null,
       "citation_history": [
         {
-          "year": 2021,
-          "citations": 5
-        },
-        {
-          "year": 2022,
-          "citations": 3
-        },
-        {
           "year": 2023,
-          "citations": 4
+          "citations": 1
         },
         {
           "year": 2024,
-          "citations": 7
+          "citations": 3
         },
         {
           "year": 2025,
-          "citations": 5
+          "citations": 10
         },
         {
           "year": 2026,
-          "citations": 5
+          "citations": 13
         }
       ]
     },
     {
-      "id": 29,
+      "id": 27,
       "title": "A simple, high-throughput method of protein and label removal from extracellular vesicle samples",
       "authors": "Joshua A Welsh and Bryce Killingsworth and Julia Kepley and Tim R. Traynor and Kathy McKinnon and Jason E. Savage and Deven Appel and Kenneth Aldape and Kevin A. Camphausen and Jay A. Berzofsky and Alexander R. Ivanov and Ionita Calin Ghiran and Jennifer Clare Jones",
       "venue": "",
@@ -1532,36 +1582,6 @@
         {
           "year": 2026,
           "citations": 2
-        }
-      ]
-    },
-    {
-      "id": 34,
-      "title": "Quantitative flow cytometry enables end-to-end optimization of cross-platform extracellular vesicle studies",
-      "authors": "Sean M Cook and Vera A. Tang and Joanne A Lannigan and Jennifer Clare Jones and Joshua A Welsh",
-      "venue": "",
-      "year": 2023,
-      "total_citations": 27,
-      "pub_url": "",
-      "pub_type": "manuscript",
-      "website_type": "publication",
-      "doi": null,
-      "citation_history": [
-        {
-          "year": 2023,
-          "citations": 1
-        },
-        {
-          "year": 2024,
-          "citations": 3
-        },
-        {
-          "year": 2025,
-          "citations": 10
-        },
-        {
-          "year": 2026,
-          "citations": 13
         }
       ]
     },
@@ -1624,6 +1644,10 @@
       "doi": null,
       "citation_history": [
         {
+          "year": 2021,
+          "citations": 2
+        },
+        {
           "year": 2022,
           "citations": 4
         },
@@ -1646,12 +1670,12 @@
       ]
     },
     {
-      "id": 8473,
+      "id": 209,
       "title": "Calibration of flow cytometers enables reproducible measurements of extracellular vesicle concentrations and reference range establishment",
       "authors": "Britta A. Bettin and Bo Li and Kim Falkena and Ton G. J. M. van Leeuwen and Christian Gollwitzer and Zoltán Varga and Nadine Ajzenberg and Jovan P. Antović and Pascale Berckmans and Edit I. Buzás and Randy P. Carney and Sean M Cook and Françoise Dignat‐George and Dorothée Faille and Bernd Giebel and Jennifer Clare Jones and Yohan Kim and Romaric Lacroix and Joanne A Lannigan and Fabrice Lucien and Katariina Maaninka and Erika G. Marques de Menezes and Annette Meyer and Rachel R. Mizenko and Inge Nelissen and John Nolan and Philip J. Norris and Desmond Pink and Sumeet Poudel and Stéphane Robert and Pia R. M. Siljander and Vera A. Tang and Tobias Tertel and Tina Van Den Broeck and Lili Wang and Joshua A Welsh and Rienk Nieuwland and Edwin van der Pol",
       "venue": "",
       "year": 2025,
-      "total_citations": 19,
+      "total_citations": 20,
       "pub_url": "",
       "pub_type": "manuscript",
       "website_type": "publication",
@@ -1679,6 +1703,10 @@
       "website_type": "publication",
       "doi": null,
       "citation_history": [
+        {
+          "year": 2019,
+          "citations": 1
+        },
         {
           "year": 2020,
           "citations": 4
@@ -1756,7 +1784,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 38,
       "title": "Quantification of light scattering detection efficiency and background in flow cytometry",
       "authors": "Leonie de Rond and Frank A. W. Coumans and Joshua A Welsh and Rienk Nieuwland and Ton G. J. M. van Leeuwen and Edwin van der Pol",
       "venue": "",
@@ -1767,6 +1795,10 @@
       "website_type": "publication",
       "doi": null,
       "citation_history": [
+        {
+          "year": 2020,
+          "citations": 1
+        },
         {
           "year": 2021,
           "citations": 2
@@ -1794,7 +1826,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 39,
       "title": "Extracellular vesicle refractive index derivation utilizing orthogonal characterization",
       "authors": "Michelle L. Pleet and Sean M Cook and Vera A. Tang and Emily H. Stack and Verity J. Ford and Joanne A Lannigan and Ngoc Do and Ellie Wenger and Jean-Luc Fraikin and Steven Jacobson and Jennifer Clare Jones and Joshua A Welsh",
       "venue": "",
@@ -1832,6 +1864,10 @@
       "doi": null,
       "citation_history": [
         {
+          "year": 2022,
+          "citations": 1
+        },
+        {
           "year": 2024,
           "citations": 3
         },
@@ -1846,7 +1882,7 @@
       ]
     },
     {
-      "id": 5008,
+      "id": 215,
       "title": "Minimal 757 information for studies of extracellular vesicles 2018 (MISEV2018): a position statement of the 758 International Society for Extracellular Vesicles and update of the MISEV2014 guidelines",
       "authors": "C Théry and KW Witwer and E Aikawa and MJ Alcaraz and JD Anderson and R Andriantsitohaina",
       "venue": "J Extracell",
@@ -1888,6 +1924,40 @@
       ]
     },
     {
+      "id": 40,
+      "title": "EV translational horizons as viewed across the complex landscape of liquid biopsies",
+      "authors": "Bryce Killingsworth and Joshua A Welsh and Jennifer Clare Jones",
+      "venue": "",
+      "year": 2021,
+      "total_citations": 12,
+      "pub_url": "",
+      "pub_type": "manuscript",
+      "website_type": "publication",
+      "doi": null,
+      "citation_history": [
+        {
+          "year": 2022,
+          "citations": 1
+        },
+        {
+          "year": 2023,
+          "citations": 5
+        },
+        {
+          "year": 2024,
+          "citations": 1
+        },
+        {
+          "year": 2025,
+          "citations": 2
+        },
+        {
+          "year": 2026,
+          "citations": 2
+        }
+      ]
+    },
+    {
       "id": 41,
       "title": "High sensitivity protein gel electrophoresis label compatible with mass-spectrometry",
       "authors": "Joshua A Welsh and Lisa M. Miller Jenkins and Julia Kepley and Gaelyn C. Lyons and David M. Moore and Tim R. Traynor and Jay A. Berzofsky and Jennifer Clare Jones",
@@ -1918,40 +1988,6 @@
         {
           "year": 2025,
           "citations": 4
-        },
-        {
-          "year": 2026,
-          "citations": 2
-        }
-      ]
-    },
-    {
-      "id": 40,
-      "title": "EV translational horizons as viewed across the complex landscape of liquid biopsies",
-      "authors": "Bryce Killingsworth and Joshua A Welsh and Jennifer Clare Jones",
-      "venue": "",
-      "year": 2021,
-      "total_citations": 11,
-      "pub_url": "",
-      "pub_type": "manuscript",
-      "website_type": "publication",
-      "doi": null,
-      "citation_history": [
-        {
-          "year": 2022,
-          "citations": 1
-        },
-        {
-          "year": 2023,
-          "citations": 5
-        },
-        {
-          "year": 2024,
-          "citations": 1
-        },
-        {
-          "year": 2025,
-          "citations": 2
         },
         {
           "year": 2026,
@@ -2012,7 +2048,7 @@
       ]
     },
     {
-      "id": 8815,
+      "id": 220,
       "title": "The nanoflow repository",
       "authors": "Jessie E Arce and Joshua A Welsh and Sean M Cook and John Tigges and Ionita Calin Ghiran and Jennifer Clare Jones and Andrew Jackson and Matthew E. Roth and Aleksandar Milosavljevic",
       "venue": "",
@@ -2238,7 +2274,7 @@
       ]
     },
     {
-      "id": 12353,
+      "id": 227,
       "title": "FCM Scatter-Diameter Software-Joshua A. Welsh",
       "authors": "",
       "venue": "",
@@ -2256,7 +2292,7 @@
       ]
     },
     {
-      "id": 12354,
+      "id": 228,
       "title": "Quantitative Flow Cytometry (qFCM) protocols for end-to-end optimization of cross-platform extracellular vesicle studies",
       "authors": "Sean M Cook and Vera A. Tang and Joanne Lannigan and Jennifer Clare Jones and Joshua A Welsh",
       "venue": "",
@@ -2305,46 +2341,59 @@
       "citation_history": []
     },
     {
-      "id": 7290,
+      "id": 231,
       "title": "Cross-Calibration: Assignment of instrument-specific fluorescence standard units to multi-peak rainbow beads",
       "authors": "Vera A. Tang and Joshua A Welsh",
-      "venue": "",
+      "venue": "protocols.io",
       "year": 2026,
       "total_citations": 0,
-      "pub_url": "",
+      "pub_url": "https://doi.org/10.17504/protocols.io.6qpvr1o6pgmk/v1",
       "pub_type": "protocol",
       "website_type": "protocol",
-      "doi": null,
+      "doi": "10.17504/protocols.io.6qpvr1o6pgmk/v1",
       "citation_history": []
     },
     {
-      "id": 12554,
+      "id": 232,
       "title": "Gain-independent flow cytometry data",
-      "authors": "",
+      "authors": "Peter Ludington Mage and Wenyu Bai and Joshua Aden Welsh",
       "venue": "",
       "year": 2026,
       "total_citations": 0,
-      "pub_url": "",
-      "pub_type": "manuscript",
-      "website_type": "publication",
+      "pub_url": "https://patents.google.com/patent/US20260219159A1/en",
+      "pub_type": "patent",
+      "website_type": "patent",
       "doi": null,
       "citation_history": []
     },
     {
-      "id": 12553,
+      "id": 332,
+      "title": "Light detection systems for small particle detection and methods of use thereof",
+      "authors": "Austin Wu and Jizuo Zou and Julius Steven Simon and Joshua Aden Welsh",
+      "venue": null,
+      "year": 2026,
+      "total_citations": 0,
+      "pub_url": "https://patents.google.com/patent/US20260298795A1/en",
+      "pub_type": "patent",
+      "website_type": "patent",
+      "doi": null,
+      "citation_history": []
+    },
+    {
+      "id": 233,
       "title": "Methods for calibrating spectral data signals in flow cytometry data and systems for same",
-      "authors": "",
+      "authors": "Joshua Welsh and Peter Ludington Mage",
       "venue": "",
       "year": 2026,
       "total_citations": 0,
-      "pub_url": "",
-      "pub_type": "manuscript",
-      "website_type": "publication",
+      "pub_url": "https://patents.google.com/patent/US20260227322A1/en",
+      "pub_type": "patent",
+      "website_type": "patent",
       "doi": null,
       "citation_history": []
     },
     {
-      "id": 556,
+      "id": 234,
       "title": "Methods for detector gain modulation and systems for same",
       "authors": "",
       "venue": "",
@@ -2357,7 +2406,7 @@
       "citation_history": []
     },
     {
-      "id": 53,
+      "id": 235,
       "title": "Real-time, automated, standardized, and transparent analysis of microfluidic nanoparticle data with RPSPASS",
       "authors": "Michelle L. Pleet and Sean M Cook and Bryce Killingsworth and Timothy R. Traynor and Dove-Anna Johnson and Emily H. Stack and Verity J. Ford and Cláudio Pinheiro and Jessie E Arce and Jason E. Savage and Matthew E. Roth and Aleksandar Milosavljevic and Ionita Calin Ghiran and An Hendrix and Steve Jacobson and Joshua A Welsh and Jennifer Clare Jones",
       "venue": "",
@@ -2370,33 +2419,33 @@
       "citation_history": []
     },
     {
-      "id": 8907,
+      "id": 236,
       "title": "Sex Differences in Urinary Extracellular Vesicles Originating from the Genitourinary System in Health and Disease",
       "authors": "Priyadarshini Pantham and E. Aleksejeva-Zagura and K. Barreiro and Dylan Burger and Lindsey A. Burnett and Molly C. Fisher and Janne Leivo and E. Martens and M. S. Y. Ng and John P. Nolan and P. Svenningsen and Inge Varik and A. Velthut-Meikas and Joshua Welsh and U. Erdbrügger and M. Puhka",
-      "venue": "",
+      "venue": "Am J Physiol Renal Physiol",
       "year": 2026,
       "total_citations": 0,
-      "pub_url": "",
+      "pub_url": "https://doi.org/10.1152/ajprenal.00402.2025",
       "pub_type": "manuscript",
       "website_type": "publication",
-      "doi": null,
+      "doi": "10.1152/ajprenal.00402.2025",
       "citation_history": []
     },
     {
-      "id": 11488,
+      "id": 237,
       "title": "Sex differences in urinary extracellular vesicles originating from the genitourinary system in health and disease",
       "authors": "Priyadarshini Pantham and Elina Aleksejeva and Karina A. Barreiro and Dylan E Burger and Lindsey A. Burnett and Molly Ainsman Fisher and Janne Leivo and Elena Martens and Monica Suet Ying Ng and John Nolan and Per Svenningsen and Inge Varik and Agne Velthut‐Meikas and Joshua Welsh and Uta Erdbrügger and Maija Puhka",
-      "venue": "",
+      "venue": "Am J Physiol Renal Physiol",
       "year": 2026,
       "total_citations": 0,
-      "pub_url": "",
+      "pub_url": "https://doi.org/10.1152/ajprenal.00402.2025",
       "pub_type": "manuscript",
       "website_type": "publication",
-      "doi": null,
+      "doi": "10.1152/ajprenal.00402.2025",
       "citation_history": []
     },
     {
-      "id": 55,
+      "id": 54,
       "title": "Flow cells having optimized high voltage electrodes, flow cytometers including the same, and methods of use thereof",
       "authors": "",
       "venue": "",
@@ -2409,7 +2458,7 @@
       "citation_history": []
     },
     {
-      "id": 54,
+      "id": 53,
       "title": "Methods and systems for gain-independent data normalization in flow cytometry data and systems for same",
       "authors": "",
       "venue": "",
@@ -2422,7 +2471,7 @@
       "citation_history": []
     },
     {
-      "id": 57,
+      "id": 56,
       "title": "Quantification and characterization of extracellular vesicles by flow cytometry",
       "authors": "Ekaterina Petrovich‐Kopitman and Joshua A Welsh and Shimrit Adutler‐Lieber and Avraham Dayan and Ziv Porat",
       "venue": "",
@@ -2435,7 +2484,7 @@
       "citation_history": []
     },
     {
-      "id": 56,
+      "id": 55,
       "title": "Quantitative flow cytometry light scatter detector alignment",
       "authors": "",
       "venue": "",
@@ -2448,7 +2497,7 @@
       "citation_history": []
     },
     {
-      "id": 1499,
+      "id": 242,
       "title": "Analysis of Extracellular Vesicle Signatures From Multiple Sclerosis Cerebrospinal Fluid",
       "authors": "",
       "venue": "",
@@ -2461,7 +2510,7 @@
       "citation_history": []
     },
     {
-      "id": 7980,
+      "id": 243,
       "title": "Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches (vol 13, e12404, 2024)",
       "authors": "JA Welsh and DC Goberdhan and L O'Driscoll and E Buzas and C Blenkiron and B Bussolati and H Cai and D Di Vizio and TAP Driedonks and U Erdbrugger and JM Falco-Perez and QL Fu and AF Hill and M Lenassi and SK Lim and MG Mahoney and S Mohanty and A Moller and R Nieuwland and KW Witwer",
       "venue": "Journal of Extracellular Vesicles",
@@ -2474,7 +2523,7 @@
       "citation_history": []
     },
     {
-      "id": 59,
+      "id": 58,
       "title": "TMIC-09. PRIMARY CILIA REGULATE EXTRACELLULAR VESICLE-MEDIATED IMMUNOSUPPRESSION IN HUMAN GLIOBLASTOMA CELLS",
       "authors": "Mi-Yeon Jung and Josie Trichka and Masahiro Oishi and Afua Agyeman-Andoh and Joshua A Welsh and Jubin George and Amanda M. Roehrkasse and Maxwell Thomas Laws and Jennifer Clare Jones and Stanley Adoro and Ian F. Parney and Desmond A. Brown",
       "venue": "",
@@ -2487,7 +2536,7 @@
       "citation_history": []
     },
     {
-      "id": 60,
+      "id": 59,
       "title": "Viral Immune Signatures from Cerebrospinal Fluid Extracellular Vesicles in HAM/TSP and Other Chronic Neurological Diseases",
       "authors": "Michelle L. Pleet and Joshua A Welsh and Emily H. Stack and Sean M Cook and Dove-Anna Johnson and Bryce Killingsworth and Tim R. Traynor and Annaliese Clauze and Randall Hughes and Maria Chiara Monaco and Nyater Ngouth and Joan M. Ohayon and Yoshimi Enose‐Akahata and Avindra Nath and Irene C. M. Cortese and Daniel S. Reich and Jennifer Clare Jones and Steven Jacobson",
       "venue": "",
@@ -2500,7 +2549,7 @@
       "citation_history": []
     },
     {
-      "id": 61,
+      "id": 60,
       "title": "Flow Cytometer Fluorescence Voltration for FCMPASS",
       "authors": "Joshua A Welsh and Sean M Cook and Jennifer Clare Jones",
       "venue": "",
@@ -2513,7 +2562,7 @@
       "citation_history": []
     },
     {
-      "id": 62,
+      "id": 61,
       "title": "Biomarker analysis for high-throughput diagnostic multiplex data",
       "authors": "",
       "venue": "",
@@ -2526,7 +2575,7 @@
       "citation_history": []
     },
     {
-      "id": 66,
+      "id": 65,
       "title": "Antigen-specific staining of EV markers with fluorochrome-conjugated antibodies",
       "authors": "Aizea Morales‐Kastresana and Joshua A Welsh and Jennifer Clare Jones",
       "venue": "",
@@ -2539,7 +2588,7 @@
       "citation_history": []
     },
     {
-      "id": 64,
+      "id": 63,
       "title": "Astrios EQ instrument setup and sample acquisition",
       "authors": "Aizea Morales‐Kastresana and Joshua A Welsh and Jennifer Clare Jones",
       "venue": "",
@@ -2552,7 +2601,7 @@
       "citation_history": []
     },
     {
-      "id": 12370,
+      "id": 250,
       "title": "BIOM-09. MULTIPLEX ANALYSIS OF CSF EXTRACELLULAR VESICLES OF INTRASPINAL TUMORS",
       "authors": "Franz Lennard Ricklefs and Ines Stevic and Christian Mende and Joshua A Welsh and Jennifer Clare Jones and Manfred Westphal and Katrin Lamszus and Sven Oliver Eicker",
       "venue": "",
@@ -2565,7 +2614,7 @@
       "citation_history": []
     },
     {
-      "id": 63,
+      "id": 62,
       "title": "Bulk EV staining with CFSE protein binding dye",
       "authors": "Aizea Morales‐Kastresana and Joshua A Welsh and Jennifer Clare Jones",
       "venue": "",
@@ -2578,7 +2627,7 @@
       "citation_history": []
     },
     {
-      "id": 65,
+      "id": 64,
       "title": "Counting particles and EVs on Astrios EQ with spike in reference beads",
       "authors": "Aizea Morales‐Kastresana and Joshua A Welsh and Jennifer Clare Jones",
       "venue": "",
@@ -2591,7 +2640,7 @@
       "citation_history": []
     },
     {
-      "id": 75,
+      "id": 74,
       "title": "FCMPASS Protocol Collection",
       "authors": "Joshua A Welsh and Jennifer Clare Jones",
       "venue": "",
@@ -2604,7 +2653,7 @@
       "citation_history": []
     },
     {
-      "id": 74,
+      "id": 73,
       "title": "FCMPASS-Acquisition and gating of fluorescence reference materials",
       "authors": "Joshua A Welsh and Jennifer Clare Jones",
       "venue": "",
@@ -2617,7 +2666,7 @@
       "citation_history": []
     },
     {
-      "id": 67,
+      "id": 66,
       "title": "FCMPASS-Acquisition and gating of light scatter reference materials",
       "authors": "Joshua A Welsh and Jennifer Clare Jones",
       "venue": "",
@@ -2630,7 +2679,7 @@
       "citation_history": []
     },
     {
-      "id": 78,
+      "id": 77,
       "title": "FCMPASS-Creating a cytometer database and datasets",
       "authors": "Joshua A. Welsh and Jennifer C. Jones",
       "venue": "",
@@ -2643,7 +2692,7 @@
       "citation_history": []
     },
     {
-      "id": 76,
+      "id": 75,
       "title": "FCMPASS-Fluorescence calibration",
       "authors": "",
       "venue": "",
@@ -2656,7 +2705,7 @@
       "citation_history": []
     },
     {
-      "id": 77,
+      "id": 76,
       "title": "FCMPASS-Importing fcs files",
       "authors": "",
       "venue": "",
@@ -2669,7 +2718,7 @@
       "citation_history": []
     },
     {
-      "id": 79,
+      "id": 78,
       "title": "FCMPASS-Light scatter calibration",
       "authors": "",
       "venue": "",
@@ -2682,7 +2731,7 @@
       "citation_history": []
     },
     {
-      "id": 80,
+      "id": 79,
       "title": "FCMPASS-Performing and reporting calibration",
       "authors": "",
       "venue": "",
@@ -2695,7 +2744,7 @@
       "citation_history": []
     },
     {
-      "id": 68,
+      "id": 67,
       "title": "MPAPASS Software Collection",
       "authors": "Joshua A Welsh and Sean M Cook and Jennifer Clare Jones",
       "venue": "",
@@ -2708,7 +2757,7 @@
       "citation_history": []
     },
     {
-      "id": 72,
+      "id": 71,
       "title": "MPAPASS-Creating an MPAPASS database",
       "authors": "Joshua A Welsh and Sean M Cook and Jennifer Clare Jones",
       "venue": "",
@@ -2721,7 +2770,7 @@
       "citation_history": []
     },
     {
-      "id": 70,
+      "id": 69,
       "title": "MPAPASS-Gating flow cytometry multiplex data",
       "authors": "",
       "venue": "",
@@ -2734,7 +2783,7 @@
       "citation_history": []
     },
     {
-      "id": 73,
+      "id": 72,
       "title": "Multiplexed assay for detection of cell culture EV surface membrane proteins",
       "authors": "Joshua A Welsh and Bryce Killingsworth and Julia Kepley and Tim R. Traynor and Alexis Barfield and Jennifer Clare Jones",
       "venue": "",
@@ -2747,7 +2796,7 @@
       "citation_history": []
     },
     {
-      "id": 81,
+      "id": 80,
       "title": "Nanosight LM10",
       "authors": "Joshua A Welsh and Bryce Killingsworth and Jason Savage and Tim R. Traynor and Jennifer Clare Jones",
       "venue": "",
@@ -2760,7 +2809,7 @@
       "citation_history": []
     },
     {
-      "id": 69,
+      "id": 68,
       "title": "Preparing EV-depleted media",
       "authors": "Aizea Morales‐Kastresana and Bryce Killingsworth and Joshua A Welsh and Tim R. Traynor and Jennifer Clare Jones",
       "venue": "",
@@ -2773,7 +2822,7 @@
       "citation_history": []
     },
     {
-      "id": 58,
+      "id": 57,
       "title": "Purification and labeling of extracellular vesicles using a mixed mode resin composition",
       "authors": "",
       "venue": "",
@@ -2786,7 +2835,7 @@
       "citation_history": []
     },
     {
-      "id": 11852,
+      "id": 268,
       "title": "Spectradyne nCS1: Sample measurement and device maintenence protocol V.",
       "authors": "Bryce Killingsworth and Joshua A Welsh and Tim R. Traynor and Michelle L. Pleet and Jennifer Clare Jones",
       "venue": "",
@@ -2799,7 +2848,7 @@
       "citation_history": []
     },
     {
-      "id": 71,
+      "id": 70,
       "title": "Ultrafiltration and purification of conditioned media (Pall Jumbsosep and Izon qEV-10)",
       "authors": "Joshua A Welsh and Julia Kepley and Bryce Killingsworth and Tim R. Traynor and Jennifer Clare Jones",
       "venue": "",
@@ -2812,7 +2861,7 @@
       "citation_history": []
     },
     {
-      "id": 12392,
+      "id": 270,
       "title": "Abstract PL04-02: Extracellular vesicles as opportunities for integrative or focused liquid biopsy studies",
       "authors": "Joshua A. Welsh and K. Aldape and Jennifer C. Jones",
       "venue": "",
@@ -2825,7 +2874,7 @@
       "citation_history": []
     },
     {
-      "id": 2210,
+      "id": 271,
       "title": "Educational Trends in Medicine: Collaborative Technologies and Pedagogical Models",
       "authors": "Craciun Dana",
       "venue": "",
@@ -2838,7 +2887,7 @@
       "citation_history": []
     },
     {
-      "id": 12395,
+      "id": 272,
       "title": "Abstract LB-A06: Pipeline for High Throughput Analysis of Exosomes in Clinical Biofluids",
       "authors": "Jennifer Clare Jones and Joshua A Welsh and Jason E. Savage and Jenn Marte and James L. Gulley and Kevin C. Conlon and Thomas A. Waldmann and Kevin A. Camphausen and Jay A. Berzofsky",
       "venue": "",
@@ -2851,7 +2900,7 @@
       "citation_history": []
     },
     {
-      "id": 12394,
+      "id": 273,
       "title": "An accessible method of flow cytometer scatter standardization for EV analysis",
       "authors": "",
       "venue": "",
@@ -2864,7 +2913,7 @@
       "citation_history": []
     },
     {
-      "id": 12396,
+      "id": 274,
       "title": "Development of a multiplex-to-single exosome analysis (MT-SEA) pipeline to characterize exosomes associated with tumour progression and responses to treatment",
       "authors": "",
       "venue": "",
@@ -2877,7 +2926,7 @@
       "citation_history": []
     },
     {
-      "id": 82,
+      "id": 81,
       "title": "Predicting Excessive Post-Operative Blood Loss in Cardiac Surgical Patients Using Platelet Microvesicles: 0730",
       "authors": "",
       "venue": "",
@@ -2890,7 +2939,7 @@
       "citation_history": []
     },
     {
-      "id": 12398,
+      "id": 276,
       "title": "How are EVs formed?",
       "authors": "",
       "venue": "",
@@ -2903,7 +2952,7 @@
       "citation_history": []
     },
     {
-      "id": 12397,
+      "id": 277,
       "title": "MPA PASS Enables Stitched Multiplex Multi-Dimensional EV Repertoire Analysis",
       "authors": "",
       "venue": "",
@@ -2916,7 +2965,7 @@
       "citation_history": []
     },
     {
-      "id": 83,
+      "id": 82,
       "title": "Minimal information for studies of extracellular vesicles (MISEV): From basic to advanced approaches",
       "authors": "Joshua A Welsh and Deborah C. I. Goberdhan and Lorraine O’Driscoll and Edit I. Buzás and Cherie Blenkiron and Benedetta Bussolati and Houjian Cai and Dolores Di Vizio and Tom A. P. Driedonks and Uta Erdbrügger and Juan Manuel Falcón‐Pérez and Qing‐Ling Fu and Andrew F. Hill and Metka Lenassi and Sai Kiang Lim and Mỹ G. Mahoney and Sujata Mohanty and Andreas Möller and Rienk Nieuwland and Takahiro Ochiya and Susmita Sahoo and Ana Cláudia Torrecilhas and Lei Zheng and Andries Zijlstra and Sarah Abuelreich and Reem Bagabas and Paolo Bergese and Esther Bridges and Marco Brucale and Dylan Burger and Randy P. Carney and Emanuele Cocucci and Rossella Crescitelli and Edveena Hanser and Adrian L. Harris and Norman J. Haughey and An Hendrix and Alexander R. Ivanov and Tijana Jovanović‐Talisman and Nicole A. Kruh‐Garcia and Vroniqa Ku'ulei‐Lyn Faustino and Diego Kyburz and Cecilia Lässer and Kathleen M. Lennon and Jan Lötvall and Adam L. Maddox and Elena S. Martens‐Uzunova and Rachel R. Mizenko and Lauren A. Newman and Andrea Ridolfi and Eva Rohde and Tatu Rojalin and Andrew Rowland and András Saftics and Ursula S. Sandau and Julie A. Saugstad and Faezeh Shekari and Simon Swift and Dmitry Ter‐Ovanesyan and Juan Pablo Tosar and Zivile Useckaite and Francesco Valle and Zoltán Varga and Edwin van der Pol and Martijn J. C. van Herwijnen and Marca H. M. Wauben and Ann M. Wehman and S Williams and Andrea Zendrini and Alan Zimmerman and Clotilde Théry and Kenneth W. Witwer",
       "venue": "",
@@ -2929,7 +2978,7 @@
       "citation_history": []
     },
     {
-      "id": 84,
+      "id": 83,
       "title": "NIH Common Fund Extracellular RNA Communication Consortium, Phase 2 (ERCC2): Next-Generation Approaches for Isolating and Characterizing exRNA and their Carriers.",
       "authors": "",
       "venue": "",
@@ -2942,7 +2991,7 @@
       "citation_history": []
     },
     {
-      "id": 12399,
+      "id": 280,
       "title": "What are EVs?",
       "authors": "",
       "venue": "",
@@ -2957,124 +3006,46 @@
   ],
   "sync_log": [
     {
-      "id": 210,
-      "synced_at": "2026-11-07T02:00:00.588391+00:00",
+      "id": 7,
+      "synced_at": "2026-11-30T03:37:13.910107+00:00",
       "status": "success",
-      "message": "Synced 99 publications"
+      "message": "Refreshed Scholar profile and 99 listings, retaining publication detail history"
     },
     {
-      "id": 209,
-      "synced_at": "2026-11-06T02:00:00.562434+00:00",
-      "status": "success",
-      "message": "Fallback sync: authors only (scholarly blocked)"
+      "id": 6,
+      "synced_at": "2026-04-05T05:18:05.563672+00:00",
+      "status": "error",
+      "message": "Cannot Fetch from Google Scholar."
     },
     {
-      "id": 208,
-      "synced_at": "2026-11-05T02:00:00.579902+00:00",
-      "status": "success",
-      "message": "Synced 99 publications"
+      "id": 5,
+      "synced_at": "2026-04-05T04:25:39.161817+00:00",
+      "status": "error",
+      "message": "Cannot Fetch from Google Scholar."
     },
     {
-      "id": 207,
-      "synced_at": "2026-11-04T02:00:00.547874+00:00",
-      "status": "success",
-      "message": "Fallback sync: authors only (scholarly blocked)"
+      "id": 4,
+      "synced_at": "2026-04-05T04:24:21.167548+00:00",
+      "status": "error",
+      "message": "Cannot Fetch from Google Scholar."
     },
     {
-      "id": 206,
-      "synced_at": "2026-11-03T02:00:00.530168+00:00",
-      "status": "success",
-      "message": "Synced 99 publications"
+      "id": 3,
+      "synced_at": "2026-04-05T04:20:44.713088+00:00",
+      "status": "error",
+      "message": "Cannot Fetch from Google Scholar."
     },
     {
-      "id": 205,
-      "synced_at": "2026-11-02T02:00:00.588876+00:00",
+      "id": 2,
+      "synced_at": "2026-04-05T03:39:00.216830+00:00",
       "status": "success",
-      "message": "Fallback sync: authors only (scholarly blocked)"
+      "message": "Synced 83 publications"
     },
     {
-      "id": 204,
-      "synced_at": "2026-11-01T02:00:00.555964+00:00",
+      "id": 1,
+      "synced_at": "2026-04-05T03:34:56.980158+00:00",
       "status": "success",
-      "message": "Synced 99 publications"
-    },
-    {
-      "id": 203,
-      "synced_at": "2026-10-31T02:00:00.569629+00:00",
-      "status": "success",
-      "message": "Fallback sync: authors only (scholarly blocked)"
-    },
-    {
-      "id": 202,
-      "synced_at": "2026-10-30T02:00:00.573040+00:00",
-      "status": "success",
-      "message": "Synced 99 publications"
-    },
-    {
-      "id": 201,
-      "synced_at": "2026-10-29T02:00:00.593675+00:00",
-      "status": "success",
-      "message": "Fallback sync: authors only (scholarly blocked)"
-    },
-    {
-      "id": 200,
-      "synced_at": "2026-10-28T02:00:00.581031+00:00",
-      "status": "success",
-      "message": "Synced 99 publications"
-    },
-    {
-      "id": 199,
-      "synced_at": "2026-10-27T02:00:00.511257+00:00",
-      "status": "success",
-      "message": "Synced 99 publications"
-    },
-    {
-      "id": 198,
-      "synced_at": "2026-10-26T02:00:00.544713+00:00",
-      "status": "success",
-      "message": "Fallback sync: authors only (scholarly blocked)"
-    },
-    {
-      "id": 197,
-      "synced_at": "2026-10-25T02:00:00.573026+00:00",
-      "status": "success",
-      "message": "Synced 100 publications"
-    },
-    {
-      "id": 196,
-      "synced_at": "2026-10-24T02:00:00.541207+00:00",
-      "status": "success",
-      "message": "Fallback sync: authors only (scholarly blocked)"
-    },
-    {
-      "id": 195,
-      "synced_at": "2026-10-23T02:00:00.549088+00:00",
-      "status": "success",
-      "message": "Synced 100 publications"
-    },
-    {
-      "id": 194,
-      "synced_at": "2026-10-22T02:00:00.632966+00:00",
-      "status": "success",
-      "message": "Fallback sync: authors only (scholarly blocked)"
-    },
-    {
-      "id": 193,
-      "synced_at": "2026-10-21T02:00:00.529227+00:00",
-      "status": "success",
-      "message": "Synced 100 publications"
-    },
-    {
-      "id": 192,
-      "synced_at": "2026-10-20T02:00:00.619266+00:00",
-      "status": "success",
-      "message": "Fallback sync: authors only (scholarly blocked)"
-    },
-    {
-      "id": 191,
-      "synced_at": "2026-10-19T02:00:00.531344+00:00",
-      "status": "success",
-      "message": "Synced 100 publications"
+      "message": "Synced 83 publications"
     }
   ]
 }
