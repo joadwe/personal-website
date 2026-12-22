@@ -24,5 +24,21 @@
     "venue": "Am J Physiol Renal Physiol",
     "doi": "10.1152/ajprenal.00402.2025",
     "pub_url": "https://doi.org/10.1152/ajprenal.00402.2025"
+  },
+  "Real-time, automated, standardized, and transparent analysis of microfluidic nanoparticle data with RPSPASS": {
+    "doi": "10.64898/2026.03.30.715405",
+    "pub_url": "https://doi.org/10.64898/2026.03.30.715405"
+  },
+  "Applying dynamic instrument scaling factors": {
+    "authors": "Joshua Aden Welsh and Peter Ludington Mage",
+    "year": 2026,
+    "website_type": "patent",
+    "pub_url": "https://patents.google.com/patent/US20260348827A1/en"
+  },
+  "Flow cytometer dynamic range visualization": {
+    "authors": "Joshua Aden Welsh and Peter Ludington Mage",
+    "year": 2026,
+    "website_type": "patent",
+    "pub_url": "https://patents.google.com/patent/US20260328670A1/en"
   }
 }

@@ -5,13 +5,14 @@
 
 var jwPubChart = null; // Store chart instance for cleanup
 var jwPubChartMode = "publications";
+var jwPubChartChoice = null;
 var jwPubChartBase = null;
 var jwPubCitationChart = null;
 window.jwCurrentPublicationFilter = { activeFilter: "all", query: "" };
 
 function jwInitCharts() {
   const canvas = document.getElementById("jw-pub-chart");
-  if (!canvas) return;
+  if (jwPubChart && jwPubChart.canvas === canvas) return;
 
   // Destroy previous chart instance if it exists
   if (jwPubChart) {
@@ -19,6 +20,10 @@ function jwInitCharts() {
     jwPubChart = null;
   }
   jwPubChartMode = "publications";
+  jwPubChartChoice = null;
+  jwPubCitationChart = null;
+  jwPubChartBase = null;
+  if (!canvas) return;
 
   // Parse data from the element's data attribute, or fall back to defaults
   let labels, data;
@@ -125,7 +130,8 @@ function initPublicationChartToggle() {
   buttons.forEach(function (button) {
     button.disabled = button.getAttribute("data-jw-chart-mode") === "citations" && !jwPubCitationChart;
     button.addEventListener("click", function () {
-      setPublicationChartMode(button.getAttribute("data-jw-chart-mode"));
+      jwPubChartChoice = button.getAttribute("data-jw-chart-mode");
+      setPublicationChartMode(jwPubChartChoice);
     });
   });
 
@@ -178,9 +184,8 @@ function jwSetCitationChartData(history, publications) {
     button.disabled = false;
   });
 
-  if (jwPubChartMode === "citations") {
-    jwUpdatePublicationChartForFilter({ animate: true });
-  }
+  // Keep a visitor's selection if they used the toggle while Scholar was loading.
+  setPublicationChartMode(jwPubChartChoice || "citations");
 }
 
 function jwUpdatePublicationChartForFilter(options) {

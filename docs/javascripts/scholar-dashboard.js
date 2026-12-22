@@ -18,6 +18,7 @@ function jwInitScholarDashboard() {
       return response.json();
     })
     .then(function (data) {
+      if (document.getElementById("jw-scholar-dashboard") !== root) return;
       window.jwScholarPublicationLookup = buildPublicationLookup(data.publications || []);
       renderScholarSummary(root, data);
       enhancePublicationItems(data.publications || []);

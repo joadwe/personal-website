@@ -11,6 +11,7 @@
   <button class="jw-filter-btn" data-jw-filter="patent">Patents</button>
   <button class="jw-filter-btn" data-jw-filter="preprint">Preprints</button>
   <button class="jw-filter-btn" data-jw-filter="protocol">Protocols</button>
+  <button class="jw-filter-btn" data-jw-filter="dataset">Datasets</button>
   <span class="jw-filter-count" id="jw-filter-count"></span>
 </div>
 
@@ -23,12 +24,16 @@
       <button class="jw-chart-mode-btn" type="button" data-jw-chart-mode="citations" aria-pressed="false" disabled>Citations/year</button>
     </div>
   </div>
-  <canvas id="jw-pub-chart" data-jw-chart='{"labels": ["2014", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "values": [1, 2, 9, 9, 32, 6, 6, 8, 8, 5, 8]}'></canvas>
+  <canvas id="jw-pub-chart" data-jw-chart='{"labels": ["2014", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "values": [1, 2, 9, 9, 32, 6, 6, 8, 8, 5, 11]}'></canvas>
 </div>
 
 !!! info "Publications, Chapters, Patents and Datasets"
     Here, you can find links to each of my publications, book chapters, patents, and associated datasets.
 ## 2026
+
+<div class="jw-pub-item" data-jw-type="dataset" data-jw-year="2026" markdown>
+1. Tang V, Welsh J (2026), **Manuscript Data for "Single-particle detection of T7 bacteriophage by flow cytometry enables evaluation of virus yield and surface antigen display of particles resulting from different production methods."**, Figshare, DOI: 10.6084/m9.figshare.35198203 [[website](https://doi.org/10.6084/m9.figshare.35198203){:target="_blank"}]
+</div>
 
 <div class="jw-pub-item" data-jw-type="chapter" data-jw-year="2026" markdown>
 1. Erdbrügger U, van Royen ME, Verhaegh GW, Grange C, Burger D, Greig M, Welsh JA, Nyman TA, Llorente A, Martens-Uzunova E, Puhka M, Barreiro KA, Ng MSY (2026), **Analysis of Urinary Extracellular Vesicles**, In: Srivastava AK (Ed.), Extracellular Vesicles, Springer US, pp. 115-166, DOI: 10.1007/978-1-0716-4905-3_7 \[[website](https://doi.org/10.1007/978-1-0716-4905-3_7){:target="_blank"}]
@@ -40,7 +45,7 @@
 </div>
 
 <div class="jw-pub-item" data-jw-type="preprint" data-jw-year="2026" markdown>
-48. Pleet ML, Cook SM, Killingsworth B, Traynor T, Johnson D, Stack EH, Ford VJ, Pinheiro C, Arce J, Savage J, Roth M, Milosavljevic A, Ghiran I, Hendrix A, Jacobson S, Welsh JA, Jones JC., **Real-time, automated, standardized, and transparent analysis of microfluidic nanoparticle data with RPSPASS**, bioRxiv, 2026, DOI: 10.64898/2026.03.30.715405.abstract \[[website](https://doi.org/10.64898/2026.03.30.715405.abstract){:target="_blank"}]
+48. Pleet ML, Cook SM, Killingsworth B, Traynor T, Johnson D, Stack EH, Ford VJ, Pinheiro C, Arce J, Savage J, Roth M, Milosavljevic A, Ghiran I, Hendrix A, Jacobson S, Welsh JA, Jones JC., **Real-time, automated, standardized, and transparent analysis of microfluidic nanoparticle data with RPSPASS**, bioRxiv, 2026, DOI: 10.64898/2026.03.30.715405 \[[website](https://doi.org/10.64898/2026.03.30.715405){:target="_blank"}]
 </div>
 
 <div class="jw-pub-item" data-jw-type="protocol" data-jw-year="2026" markdown>
@@ -61,6 +66,14 @@
 
 <div class="jw-pub-item" data-jw-type="patent" data-jw-year="2026" markdown>
 1. Welsh J, Mage PL, **Methods for calibrating spectral data signals in flow cytometry data and systems for same**, [[website](https://patents.google.com/patent/US20260227322A1/en){:target="_blank"}]
+</div>
+
+<div class="jw-pub-item" data-jw-type="patent" data-jw-year="2026" markdown>
+1. Welsh JA, Mage PL, **Applying dynamic instrument scaling factors**, [[website](https://patents.google.com/patent/US20260348827A1/en){:target="_blank"}]
+</div>
+
+<div class="jw-pub-item" data-jw-type="patent" data-jw-year="2026" markdown>
+1. Welsh JA, Mage PL, **Flow cytometer dynamic range visualization**, [[website](https://patents.google.com/patent/US20260328670A1/en){:target="_blank"}]
 </div>
 
 ## 2025
