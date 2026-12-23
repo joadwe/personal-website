@@ -43,7 +43,14 @@ function jwInitFilters() {
     };
 
     pubItems.forEach((item) => {
-      const text = item.textContent.toLowerCase();
+      const pdf = item.querySelector(".jw-pub-pdf");
+      const text = (pdf
+        ? Array.from(pdf.parentNode.childNodes)
+            .filter((node) => node !== pdf)
+            .map((node) => node.textContent)
+            .join("")
+        : item.textContent
+      ).toLowerCase();
       const type = item.getAttribute("data-jw-type") || "publication";
       const year = item.getAttribute("data-jw-year") || "";
 

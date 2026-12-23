@@ -123,10 +123,12 @@ function linkPublicationText(target) {
   link.rel = "noopener noreferrer";
   websiteLink.remove();
 
-  while (target.firstChild) {
-    link.appendChild(target.firstChild);
-  }
-  target.appendChild(link);
+  Array.from(target.childNodes).forEach(function (node) {
+    if (!(node.nodeType === Node.ELEMENT_NODE && node.classList.contains("jw-pub-pdf"))) {
+      link.appendChild(node);
+    }
+  });
+  target.prepend(link);
 }
 
 function buildPublicationLookup(publications) {

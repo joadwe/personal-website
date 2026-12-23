@@ -1,6 +1,6 @@
 # Publications
 
-<div id="jw-scholar-dashboard" class="jw-scholar-dashboard jw-reveal" data-jw-scholar-src="../data/scholar-dashboard.json"></div>
+<div id="jw-scholar-dashboard" class="jw-scholar-dashboard jw-reveal" data-jw-scholar-src="../data/scholar-dashboard.json" data-jw-pdf-src="../data/publication-pdfs.json"></div>
 
 <!-- Filter Bar -->
 <div class="jw-filter-bar jw-reveal">

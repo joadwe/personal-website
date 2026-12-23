@@ -575,6 +575,54 @@
   text-underline-offset: 0.15em;
 }
 
+/* Direct publication PDF links */
+.md-typeset a.jw-pub-pdf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  box-sizing: border-box;
+  min-width: 2rem;
+  min-height: 1.2rem;
+  padding: 0.08rem 0.38rem;
+  margin-inline-start: 0.38rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--md-primary-fg-color--dark);
+  background: var(--md-default-bg-color);
+  font-size: 0.58rem;
+  font-weight: 750;
+  line-height: 1;
+  letter-spacing: 0.045em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+[data-md-color-scheme="slate"] .md-typeset a.jw-pub-pdf {
+  color: var(--md-primary-fg-color--light);
+}
+
+.md-typeset a.jw-pub-pdf:hover,
+.md-typeset a.jw-pub-pdf:focus-visible {
+  background: var(--md-accent-fg-color--transparent);
+}
+
+.md-typeset a.jw-pub-pdf:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.jw-pub-item--hidden .jw-pub-pdf {
+  visibility: hidden;
+}
+
+@media (pointer: coarse) {
+  .md-typeset a.jw-pub-pdf {
+    min-width: 2.2rem;
+    min-height: 1.65rem;
+  }
+}
+
 /* ----------------------------------------------------------
    8. CHART CONTAINER
    ---------------------------------------------------------- */
