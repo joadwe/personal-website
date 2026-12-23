@@ -37,10 +37,6 @@
     if (typeof value !== "string" || value !== value.trim()) return null;
     try {
       var url;
-      if (value.startsWith("https://")) {
-        url = new URL(value);
-        return url.username || url.password ? null : url.href;
-      }
       if (!/^pdfs\/(?:[\w.-]+\/)*[\w.-]+\.pdf$/i.test(value)) return null;
       if (value.split("/").some(function (part) { return part === "." || part === ".."; })) return null;
       url = new URL(value, base);
