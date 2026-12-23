@@ -24,7 +24,7 @@
       <button class="jw-chart-mode-btn" type="button" data-jw-chart-mode="citations" aria-pressed="false" disabled>Citations/year</button>
     </div>
   </div>
-  <canvas id="jw-pub-chart" data-jw-chart='{"labels": ["2014", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "values": [1, 2, 9, 9, 32, 6, 6, 8, 8, 5, 11]}'></canvas>
+  <canvas id="jw-pub-chart" data-jw-chart='{"labels": ["2014", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "values": [1, 2, 9, 9, 32, 6, 6, 8, 7, 6, 11]}'></canvas>
 </div>
 
 !!! info "Publications, Chapters, Patents and Datasets"
@@ -99,11 +99,11 @@
 1. Welsh JA., **Quantitative flow cytometry light scatter detector alignment**, [[website](https://patents.google.com/patent/US20250321179A1/en){:target="_blank"}]
 </div>
 
-## 2024
-
-<div class="jw-pub-item" data-jw-type="publication" data-jw-year="2024" markdown>
-1. Cavicchi, R.E., Ripple, D.C., Welsh, J.A., Izac, J.R., Peterson, A.W., Goldfain, A.M., Vreeland, W.N. (2024), **Measuring the size of oil droplets in a flow cytometer using Mie resonances: A possible size calibration ladder for 0.5–6 μm**, Cytometry Part A, doi: 10.1002/cyto.a.24912 [[website](https://doi.org/10.1002/cyto.a.24912){ :target="_blank"}]
+<div class="jw-pub-item" data-jw-type="publication" data-jw-year="2025" markdown>
+1. Cavicchi, R.E., Ripple, D.C., Welsh, J.A., Izac, J.R., Peterson, A.W., Goldfain, A.M., Vreeland, W.N. (2025), **Measuring the size of oil droplets in a flow cytometer using Mie resonances: A possible size calibration ladder for 0.5–6 μm**, Cytometry A. 2025;107(1):45–53. doi: 10.1002/cyto.a.24912 [[website](https://doi.org/10.1002/cyto.a.24912){ :target="_blank"}]
 </div>
+
+## 2024
 
 <div class="jw-pub-item" data-jw-type="publication" data-jw-year="2024" markdown>
 1. Kim, J., Xu, S., Jung, S.-R., Nguyen, A., Cheng, Y., Zhao, M., Fujimoto, B. S., Nelson, W., Schiro, P., Franklin, J. L., Higginbotham, J. N., Coffey, R. J., Shi, M., Vojtech, L. N., Hladik, F., Tewari, M., Tigges, J., Ghiran, I., Jovanovic-Talisman, T., … Chiu, D. T. (2024), **Comparison of EV characterization by commercial high-sensitivity flow cytometers and a custom single-molecule flow cytometer**, _Journal of Extracellular Vesicles_, 13, e12498, doi: 10.1002/jev2.12498 [[website](https://doi.org/10.1002/jev2.12498){:target="_blank"}]
@@ -157,7 +157,7 @@
 </div>
 
 <div class="jw-pub-item" data-jw-type="publication" data-jw-year="2023" markdown>
-11. Welsh JA, Arkesteijn GJA, Bremer M, Cimorelli M, Dignat-George F, Giebel B, Görgens A, Hendrix A, Kuiper M, Lacroix R, Lannigan J, van Leeuwen TG, Lozano-Andrés E, Rao S, Robert S, de Rond L, Tang VA, Tertel T, Yan X, Wauben MHM, Nolan JP, Jones JC, Nieuwland R, van der Pol E., **A compendium of single extracellular vesicle flow cytometry**, J Extracell Vesicles. 2021 Dec;10(14):e12182. doi: 10.1002/jev2.12182., 2023, DOI: 10.1002/jev2.12299 [[website](https://doi.org/10.1002/jev2.12299){:target="_blank"}]
+11. Welsh JA, Arkesteijn GJA, Bremer M, Cimorelli M, Dignat-George F, Giebel B, Görgens A, Hendrix A, Kuiper M, Lacroix R, Lannigan J, van Leeuwen TG, Lozano-Andrés E, Rao S, Robert S, de Rond L, Tang VA, Tertel T, Yan X, Wauben MHM, Nolan JP, Jones JC, Nieuwland R, van der Pol E., **A compendium of single extracellular vesicle flow cytometry**, J Extracell Vesicles. 2023;12(2):e12299. doi: 10.1002/jev2.12299 [[website](https://doi.org/10.1002/jev2.12299){:target="_blank"}]
 </div>
 
 
