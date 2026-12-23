@@ -6,6 +6,8 @@ Every PDF button on the Publications page opens an unchanged file from this webs
 
 ## Copies hosted on this site
 
+- [Calibration of Flow Cytometers Enables Reproducible Measurements of Extracellular Vesicle Concentrations and Reference Range Establishment](pmc12703049.pdf). Bettin BA et al., J Extracell Vesicles. 2025;14(12):e70189. [DOI](https://doi.org/10.1002/jev2.70189); [Original source](https://pmc-oa-opendata.s3.amazonaws.com/PMC12703049.1/PMC12703049.1.pdf); [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Unchanged publisher PDF, shared for noncommercial academic dissemination.
+
 - [Applying dynamic instrument scaling factors](us-20260348827.pdf). [Original source](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260348827); [Official USPTO facsimile (unchanged)](https://www.uspto.gov/terms-use-uspto-websites#patent-information).
 - [Cross-Calibration: Assignment of instrument-specific fluorescence standard units to multi-peak rainbow beads](cross-calibration-assignment-of-instrument-specifi-6qpvr1o6pgmk.pdf). [Original source](https://www.protocols.io/view/cross-calibration-assignment-of-instrument-specifi-6qpvr1o6pgmk.pdf); [Creative Commons Attribution (CC BY), as stated in the PDF](https://www.protocols.io/help/getting-started/understanding-public-and-private-content-on-protoc).
 - [Flow cytometer dynamic range visualization](us-20260328670.pdf). [Original source](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260328670); [Official USPTO facsimile (unchanged)](https://www.uspto.gov/terms-use-uspto-websites#patent-information).
