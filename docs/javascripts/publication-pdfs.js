@@ -60,10 +60,11 @@
       var title = item.querySelector("strong");
       var button = document.createElement("a");
       button.className = "jw-pub-pdf";
-      button.textContent = "PDF";
+      var label = key === "10.64898/2026.03.30.715405" ? "Preprint PDF" : "PDF";
+      button.textContent = label;
       button.setAttribute("aria-label", title
-        ? "Open PDF: " + title.textContent.trim() + " (opens in a new tab)"
-        : "Open publication PDF (opens in a new tab)");
+        ? "Open " + label + ": " + title.textContent.trim() + " (opens in a new tab)"
+        : "Open " + label + " (opens in a new tab)");
       button.href = href;
       button.target = "_blank";
       button.rel = "noopener noreferrer";
