@@ -29,6 +29,8 @@
 
 !!! info "Publications, Chapters, Patents and Datasets"
     Here, you can find links to each of my publications, book chapters, patents, and associated datasets.
+
+    [Browse hosted PDFs and source credits](pdfs/index.md).
 ## 2026
 
 <div class="jw-pub-item" data-jw-type="dataset" data-jw-year="2026" markdown>

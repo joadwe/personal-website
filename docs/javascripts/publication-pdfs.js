@@ -60,7 +60,7 @@
       var title = item.querySelector("strong");
       var button = document.createElement("a");
       button.className = "jw-pub-pdf";
-      var label = key === "10.64898/2026.03.30.715405" ? "Preprint PDF" : "PDF";
+      var label = ["10.64898/2026.03.30.715405", "10.1101/614461"].includes(key) ? "Preprint PDF" : "PDF";
       button.textContent = label;
       button.setAttribute("aria-label", title
         ? "Open " + label + ": " + title.textContent.trim() + " (opens in a new tab)"
